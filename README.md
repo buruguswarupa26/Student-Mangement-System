@@ -1,8 +1,12 @@
- # Student Management System
+# 🎓 Student Management System
+
+## 📖 Description
 
 A simple Student Management System developed using Python. This project performs CRUD (Create, Read, Update, Delete) operations using file handling.
 
-## Features
+---
+
+## ✨ Features
 
 - Add Student
 - View Students
@@ -11,27 +15,74 @@ A simple Student Management System developed using Python. This project performs
 - Delete Student
 - Duplicate Student ID Validation
 
-## Technologies Used
+---
+
+## 🛠️ Technologies Used
 
 - Python
 - File Handling
 
-## Project Structure
+---
 
-```
+## 📁 Project Structure
+
+```text
 Student-Management-System/
-│
-├── main.py
-├── Students.txt
-└── README.md
+│── main.py
+│── Students.txt
+│── README.md
+│── menu.png
+│── add_student.png
+│── search_student.png
+│── view_student.png
 ```
 
-## How to Run
+---
 
-1. Open the project in VS Code.
-2. Run `main.py`.
-3. Choose options from the menu.
+## ▶️ How to Run
 
-## Author
+```bash
+python3 main.py
+```
 
-Burugu Swaroopa
+---
+
+## 📸 Screenshots
+
+### Main Menu
+
+<p align="center">
+  <img src="menu.png" width="700"/>
+</p>
+
+### Add Student
+
+<p align="center">
+  <img src="add_student.png" width="700"/>
+</p>
+
+### Search Student
+
+<p align="center">
+  <img src="search_student.png" width="700"/>
+</p>
+
+### View Students
+
+<p align="center">
+  <img src="view_student.png" width="700"/>
+</p>
+
+---
+
+## 🚀 Future Improvements
+
+- GUI using Tkinter
+- Database Integration (MySQL)
+- Export to CSV
+
+---
+
+## 👩‍💻 Author
+
+**Burugu Swarupa**
