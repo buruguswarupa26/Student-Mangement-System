@@ -1,2 +1,1 @@
-102,puji,25,bzc
-103,raj,21,poly
+101,swarupa,19,cse
